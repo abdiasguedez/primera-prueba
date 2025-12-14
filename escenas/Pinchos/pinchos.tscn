@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://bqhxkvm2nt6cr"]
+
+[ext_resource type="Script" path="res://escenas/Pinchos/pinchos.gd" id="1_0k2p3"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1qvx0"]
+height = 32.0
+radius = 16.0
+
+[node name="Pinchos" type="Area2D"]
+collision_layer = 2
+collision_mask = 8
+script = ExtResource("1_0k2p3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_1qvx0")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = 1
